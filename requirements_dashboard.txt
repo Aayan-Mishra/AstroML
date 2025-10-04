@@ -1,0 +1,12 @@
+# AstroML Dashboard Requirements
+# Install with: pip install -r requirements_dashboard.txt
+
+# Beautiful CLI
+rich>=13.0.0
+
+# Web Dashboard
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Charting (for future enhancements)
+plotly>=5.0.0
